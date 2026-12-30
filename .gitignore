@@ -1,0 +1,36 @@
+# Virtual environments
+.venv*/
+venv*/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller & build artifacts
+build/
+dist/
+*.manifest
+
+# Runtime database & patient records (do not commit patient data)
+lab_database.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Generated reports & invoices
+generated_docs/
+
+# Offline installer redistributables & large local samples
+redist/
+report_sample.png
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
